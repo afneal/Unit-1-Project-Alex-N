@@ -14,12 +14,12 @@ function FlightInfo({ flightData, setFlightData }) {
             arrivalTime: "",
             seatNumber: "",
             connections: [
-                
+
             ]
         }]
     );
 
-   
+
 
 
     const handleSubmit = (event) => {
@@ -53,7 +53,7 @@ function FlightInfo({ flightData, setFlightData }) {
 
     }
 
-    
+
 
     const handleFlightDelete = (flightIndex) => { //at specific index parameter, copy array, then splice out that index value. Set state to new array
         const delFlight = [...flights];
@@ -61,7 +61,7 @@ function FlightInfo({ flightData, setFlightData }) {
         setFlights(delFlight);
     }
 
-    
+
 
     const handleAddConnection = (flightIndex) => { //adds empty connections object to connections array in flights array
         const newConn = [...flights];
@@ -84,7 +84,7 @@ function FlightInfo({ flightData, setFlightData }) {
     return (
         <>
             <div className='outer-flight-wrapper'>
-                
+
                 <form className='flight-form' onSubmit={handleSubmit}>
                     <h1 className='flight-details'>Flight Details</h1>
                     {flights.map((flightElement, flightIndex) => (
@@ -152,7 +152,7 @@ function FlightInfo({ flightData, setFlightData }) {
 
                                                 }}
 
-                                                
+
                                             />
 
                                             <label>Connecting Flight Departure Time:</label>
