@@ -769,7 +769,7 @@ h1 {
     font-size: 25px;
 }
 
-@media (min-width: 430px) {
+@media (max-width: 430px) {
     .main-trip-container,
     .flights-reminders-container,
     .trip-packing-container,
