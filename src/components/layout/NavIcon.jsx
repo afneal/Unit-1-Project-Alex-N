@@ -4,7 +4,7 @@ import { FaBars } from 'react-icons/fa';
 
 function NavIcon() {
     const [isExpanded, setIsExpanded] = useState(false); //set initial state to closed navIcon window
-    
+
 
 
     useEffect(() => {

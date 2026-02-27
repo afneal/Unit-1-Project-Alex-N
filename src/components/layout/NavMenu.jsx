@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 
 
 function NavMenu() {
-    
+
     return (
         <nav className='nav-menu'>
             <ul>

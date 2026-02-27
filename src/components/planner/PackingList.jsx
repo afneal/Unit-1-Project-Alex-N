@@ -11,7 +11,7 @@ function PackingList({ packingList, setPackingList }) { //PackingList function i
 
     const handleSubmit = (event) => {
         event.preventDefault();
-        setPackingList ([...packingList, list]);
+        setPackingList([...packingList, list]);
         setList([]);
         toast.success("Packing List Successfully Saved!");
 
@@ -20,11 +20,11 @@ function PackingList({ packingList, setPackingList }) { //PackingList function i
 
 
     return (
-        
+
         //pass in List and SubmitButton child components, passing {list} and {setList} props data to child <List> component
         <>
-        
-            
+
+
             <div className='packing-list-input-container'>
                 <h1 className='packing-list-title'>Packing List</h1>
 

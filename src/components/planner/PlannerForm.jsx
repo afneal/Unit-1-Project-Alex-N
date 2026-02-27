@@ -57,8 +57,8 @@ function PlannerForm({ trips, setTrips }) {
         event.preventDefault();
 
         setTrips([...trips, days]) //make copy of empty trips array, add days to the copy
-        
-        
+
+
         setDays([{ //resets days to blank template form
             city: "",
             date: "",
@@ -77,7 +77,7 @@ function PlannerForm({ trips, setTrips }) {
     return (
         <>
             <div className='outer-wrapper-planner'>
-                
+
                 <form className='planner-form' onSubmit={handleSubmit}>
                     <h1 className='trip-details'>Trip Details</h1>
                     {days.map((day, dayIndex) => ( //map in react needs a unique key to match elements when updating the virtual DOM. 

@@ -22,7 +22,7 @@ function BuildTrips({ trips, setTrips, flightData, setFlightData, packingList, s
 
 
                 <div className="packing-reminder-buildTrips">
-                    
+
                     <div className="packing-box-buildTrips">
                         <PackingList className="packing-list-buildTrip-box" packingList={packingList} setPackingList={setPackingList} />
                     </div>

@@ -61,7 +61,7 @@ function SavedTrips({ trips, flightData, packingList, reminderList }) { //pass p
 
                     <div className="packing-box">
 
-                        
+
 
                         <div className="packing-list-container">
                             <h1 className="packing-list-text">Packing List</h1>
@@ -89,7 +89,7 @@ function SavedTrips({ trips, flightData, packingList, reminderList }) { //pass p
                 <div className="flights-reminders-container">
 
                     <div className="flights-box">
-                        
+
                         <div className="flights-container">
                             <h1 className="flights-text">Flights</h1>
 
@@ -135,7 +135,7 @@ function SavedTrips({ trips, flightData, packingList, reminderList }) { //pass p
                         </div>
                     </div>
                     <div className="reminder-box">
-                        
+
                         <div className="reminder-list-container">
                             <h1 className="reminder-list-text">Reminder List</h1>
                             {reminderList && reminderList.length > 0 ? (
